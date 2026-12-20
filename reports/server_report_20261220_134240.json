@@ -1,0 +1,91 @@
+{
+    "metadata": {
+        "project": "Python Server Monitor",
+        "timestamp": "2026-12-20T16:42:38.328495+00:00"
+    },
+    "system": {
+        "hostname": "valentin-NE15R511",
+        "operating_system": "Linux",
+        "kernel_release": "7.0.0-48-generic",
+        "architecture": "x86_64",
+        "processor": "desconocido",
+        "boot_time": "2026-12-20 13:08:13"
+    },
+    "cpu": 13.2,
+    "memory": {
+        "total": 6662275072,
+        "available": 2496286720,
+        "used": 4165988352,
+        "usage_percent": 62.5
+    },
+    "disk": {
+        "total": 84037427200,
+        "used": 20131819520,
+        "free": 59589668864,
+        "usage_percent": 25.3
+    },
+    "processes": [
+        {
+            "pid": 6533,
+            "name": "code",
+            "memory_percent": 7.119933699429215,
+            "username": "valentin",
+            "cpu_percent": 45.3,
+            "memory_rss": 474349568
+        },
+        {
+            "pid": 6471,
+            "name": "code",
+            "memory_percent": 5.935819276841771,
+            "username": "valentin",
+            "cpu_percent": 5.8,
+            "memory_rss": 395460608
+        },
+        {
+            "pid": 9086,
+            "name": "python",
+            "memory_percent": 0.24069615599324207,
+            "username": "valentin",
+            "cpu_percent": 3.8,
+            "memory_rss": 16035840
+        },
+        {
+            "pid": 6460,
+            "name": "code",
+            "memory_percent": 1.7887136558026526,
+            "username": "valentin",
+            "cpu_percent": 1.9,
+            "memory_rss": 119169024
+        },
+        {
+            "pid": 12,
+            "name": "kworker/u32:0-events_unbound",
+            "memory_percent": 0.0,
+            "username": "root",
+            "cpu_percent": 1.0,
+            "memory_rss": 0
+        }
+    ],
+    "network": {
+        "lo": {
+            "bytes_sent": 401923,
+            "bytes_recv": 401923,
+            "packets_sent": 3009,
+            "packets_recv": 3009,
+            "errin": 0,
+            "errout": 0,
+            "dropin": 0,
+            "dropout": 0
+        },
+        "wlp2s0": {
+            "bytes_sent": 19481488,
+            "bytes_recv": 51902113,
+            "packets_sent": 30835,
+            "packets_recv": 56225,
+            "errin": 0,
+            "errout": 0,
+            "dropin": 972,
+            "dropout": 0
+        }
+    }
+}

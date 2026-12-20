@@ -1,5 +1,20 @@
+
 [project]
 name = "python-server-monitor"
 version = "0.1.0"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "psutil>=7.2.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/python_server_monitor"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
