@@ -4,3 +4,4 @@ __pycache__/
 .env
 reports/
 .coverage
+.pytest_cache/.pytest_cache/
