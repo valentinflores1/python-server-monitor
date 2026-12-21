@@ -6,6 +6,7 @@ requires-python = ">=3.14"
 dependencies = [
     "psutil>=7.2.2",
 ]
+readme = "README.md"
 
 [build-system]
 requires = ["hatchling"]
@@ -17,4 +18,5 @@ packages = ["src/python_server_monitor"]
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
 ]
