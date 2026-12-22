@@ -1,8 +1,12 @@
-import psutil, time, platform, socket, datetime
+import datetime
+import platform
+import socket
+import time
 from pathlib import Path
 
-# Raíz del sistema de archivos: "/" en Linux/macOS, "C:\" en Windows.
-DEFAULT_DISK_PATH = Path.home().anchor
+import psutil
+
+DEFAULT_DISK_PATH = Path.home().anchor  # File system root: "/" on Linux/macOS, "C:\" on Windows.
 
 def _validate_interval(interval) -> None:
     if isinstance(interval, bool) or not isinstance(interval, (int, float)):
@@ -10,7 +14,6 @@ def _validate_interval(interval) -> None:
 
     if interval <= 0:
         raise ValueError("interval must be greater than 0")
-
 
 def _validate_limit(limit) -> None:
     if isinstance(limit, bool) or not isinstance(limit, int):

@@ -142,3 +142,7 @@ The tests mock `psutil`, so they do not depend on the machine or its time zone.
 - **Input validation:** functions validate type and range (for example, they reject `bool` where a number is expected).
 - **Disappearing processes:** if a process exits or denies access while being measured, it is skipped instead of breaking the report.
 - **Everything in UTC:** the report timestamp, the file name and the boot time all use the same time zone.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
